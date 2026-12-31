@@ -1,4 +1,4 @@
-# Data Jobs Dashboard w/ Power BI
+# Data Jobs Dashboard Power BI
 
   ![Data_Jobs_DashBoard.gif](../assets/fd-ezgif.com-optimize.gif)
 
