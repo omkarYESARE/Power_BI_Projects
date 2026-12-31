@@ -1,6 +1,6 @@
 # Data Jobs Dashboard w/ Power BI
 
-  ![Data_Jobs_DashBoard.gif](../Power_BI_Projects/assets/fd-ezgif.com-optimize.gif)
+  ![Data_Jobs_DashBoard.gif](../assets/fd-ezgif.com-optimize.gif)
 
 ## Introduction
 
